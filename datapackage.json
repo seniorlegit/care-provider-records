@@ -1,0 +1,509 @@
+{
+ "name": "senior-legit-care-provider-records",
+ "title": "Senior Legit: US care provider records from CMS",
+ "version": "2026-10-01",
+ "homepage": "https://seniorlegit.com/data/",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "sources": [
+  {
+   "title": "CMS Provider Data Catalog",
+   "path": "https://data.cms.gov/provider-data/"
+  },
+  {
+   "title": "Senior Legit (source of truth for this compilation)",
+   "path": "https://seniorlegit.com/data/"
+  }
+ ],
+ "description": "Per-provider summaries compiled from CMS Provider Data Catalog bulk files. An empty value means not in the federal record, never zero.",
+ "resources": [
+  {
+   "name": "nursing-homes",
+   "path": "data/nursing-homes.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 1716609,
+   "hash": "sha256:20a09a3d0d2c60a8a786a856c39c14842b79d2606de75bcc515ddc0f12cd3827",
+   "description": "14,686 rows. CMS file: Provider Information (modified 2026-10-01).",
+   "schema": {
+    "fields": [
+     {
+      "name": "ccn",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "type": "string"
+     },
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "zip",
+      "type": "string"
+     },
+     {
+      "name": "county",
+      "type": "string"
+     },
+     {
+      "name": "overall_rating",
+      "type": "integer"
+     },
+     {
+      "name": "health_inspection_rating",
+      "type": "integer"
+     },
+     {
+      "name": "staffing_rating",
+      "type": "integer"
+     },
+     {
+      "name": "qm_rating",
+      "type": "integer"
+     },
+     {
+      "name": "certified_beds",
+      "type": "integer"
+     },
+     {
+      "name": "latest_standard_inspection",
+      "type": "string"
+     },
+     {
+      "name": "health_citations_latest_cycle",
+      "type": "integer"
+     },
+     {
+      "name": "health_citations_published",
+      "type": "integer"
+     },
+     {
+      "name": "harm_or_worse_citations",
+      "type": "integer"
+     },
+     {
+      "name": "immediate_jeopardy_citations",
+      "type": "integer"
+     },
+     {
+      "name": "fines_usd_3y",
+      "type": "integer"
+     },
+     {
+      "name": "fines_and_payment_denials_3y",
+      "type": "integer"
+     },
+     {
+      "name": "total_nurse_hours_per_resident_day",
+      "type": "number"
+     },
+     {
+      "name": "nursing_staff_turnover_pct",
+      "type": "number"
+     },
+     {
+      "name": "special_focus_status",
+      "type": "string"
+     },
+     {
+      "name": "abuse_icon",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "home-health-agencies",
+   "path": "data/home-health-agencies.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 998006,
+   "hash": "sha256:206fc1f625cf66a60ccb2180222e434041446870345cede4d3edc6bd44400bc1",
+   "description": "12,409 rows. CMS file: Home Health Care Agencies (modified 2026-09-21).",
+   "schema": {
+    "fields": [
+     {
+      "name": "ccn",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "type": "string"
+     },
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "zip",
+      "type": "string"
+     },
+     {
+      "name": "quality_of_patient_care_star",
+      "type": "number"
+     },
+     {
+      "name": "patient_or_family_survey_star",
+      "type": "integer"
+     },
+     {
+      "name": "completed_surveys",
+      "type": "integer"
+     },
+     {
+      "name": "ownership",
+      "type": "string"
+     },
+     {
+      "name": "discharge_to_community_rate",
+      "type": "number"
+     },
+     {
+      "name": "preventable_hospitalization_rate",
+      "type": "number"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "hospices",
+   "path": "data/hospices.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 538867,
+   "hash": "sha256:d22590e7e874841a68c0f89564c83a968c7e0cc3b8ad8b95e60fe9d8cbad099a",
+   "description": "6,470 rows. CMS file: Hospice - General Information (modified 2026-11-05).",
+   "schema": {
+    "fields": [
+     {
+      "name": "ccn",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "type": "string"
+     },
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "zip",
+      "type": "string"
+     },
+     {
+      "name": "county",
+      "type": "string"
+     },
+     {
+      "name": "patient_or_family_survey_star",
+      "type": "integer"
+     },
+     {
+      "name": "pct_rated_9_or_10",
+      "type": "integer"
+     },
+     {
+      "name": "hospice_care_index",
+      "type": "number"
+     },
+     {
+      "name": "pct_visited_last_days_of_life",
+      "type": "number"
+     },
+     {
+      "name": "ownership",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "dialysis-centers",
+   "path": "data/dialysis-centers.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 785054,
+   "hash": "sha256:420353cd3a8bfe478b25e5b98af909394fed7f9f69b103359d35b6ce43c69503",
+   "description": "7,471 rows. CMS file: Dialysis Facility - Listing by Facility (modified 2026-10-22).",
+   "schema": {
+    "fields": [
+     {
+      "name": "ccn",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "type": "string"
+     },
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "zip",
+      "type": "string"
+     },
+     {
+      "name": "county",
+      "type": "string"
+     },
+     {
+      "name": "quality_of_patient_care_star",
+      "type": "integer"
+     },
+     {
+      "name": "patient_or_family_survey_star",
+      "type": "integer"
+     },
+     {
+      "name": "ownership",
+      "type": "string"
+     },
+     {
+      "name": "chain_organization",
+      "type": "string"
+     },
+     {
+      "name": "dialysis_stations",
+      "type": "integer"
+     },
+     {
+      "name": "cms_mortality_comparison",
+      "type": "string"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "inpatient-rehabilitation-facilities",
+   "path": "data/inpatient-rehabilitation-facilities.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 149202,
+   "hash": "sha256:b20f4845a7e538fc3276f4ac163fbffe4d6ea99da18fe5874c6308e1fe04228a",
+   "description": "1,222 rows. CMS file: Inpatient Rehabilitation Facility - General Information (modified 2026-08-12).",
+   "schema": {
+    "fields": [
+     {
+      "name": "ccn",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "type": "string"
+     },
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "zip",
+      "type": "string"
+     },
+     {
+      "name": "county",
+      "type": "string"
+     },
+     {
+      "name": "ownership",
+      "type": "string"
+     },
+     {
+      "name": "discharge_to_community_rate",
+      "type": "number"
+     },
+     {
+      "name": "cms_discharge_to_community_comparison",
+      "type": "string"
+     },
+     {
+      "name": "potentially_preventable_readmission_rate",
+      "type": "number"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "long-term-care-hospitals",
+   "path": "data/long-term-care-hospitals.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 40223,
+   "hash": "sha256:64916e0418ea8b4350e32413fad5cf62a2627314d11084d0e8781fafa58b4022",
+   "description": "311 rows. CMS file: Long-Term Care Hospital - General Information (modified 2026-08-12).",
+   "schema": {
+    "fields": [
+     {
+      "name": "ccn",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "type": "string"
+     },
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "zip",
+      "type": "string"
+     },
+     {
+      "name": "county",
+      "type": "string"
+     },
+     {
+      "name": "ownership",
+      "type": "string"
+     },
+     {
+      "name": "beds",
+      "type": "integer"
+     },
+     {
+      "name": "discharge_to_community_rate",
+      "type": "number"
+     },
+     {
+      "name": "cms_discharge_to_community_comparison",
+      "type": "string"
+     },
+     {
+      "name": "potentially_preventable_readmission_rate",
+      "type": "number"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  },
+  {
+   "name": "nursing-home-harm-citations-by-state",
+   "path": "data/nursing-home-harm-citations-by-state.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 3959,
+   "hash": "sha256:08000598b1962d6f65e8eba7d6f82d116a7612d90d574694e39d832708529d7b",
+   "description": "51 rows. CMS file: Provider Information (modified 2026-10-01).",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string"
+     },
+     {
+      "name": "state_name",
+      "type": "string"
+     },
+     {
+      "name": "nursing_homes",
+      "type": "integer"
+     },
+     {
+      "name": "homes_with_harm_or_worse_citation",
+      "type": "integer"
+     },
+     {
+      "name": "pct_homes_with_harm_or_worse_citation",
+      "type": "number"
+     },
+     {
+      "name": "homes_with_immediate_jeopardy_citation",
+      "type": "integer"
+     },
+     {
+      "name": "pct_homes_with_immediate_jeopardy_citation",
+      "type": "number"
+     },
+     {
+      "name": "fines_usd_3y",
+      "type": "integer"
+     },
+     {
+      "name": "fines_usd_per_home",
+      "type": "integer"
+     },
+     {
+      "name": "median_nursing_staff_turnover_pct",
+      "type": "number"
+     },
+     {
+      "name": "median_total_nurse_hours_per_resident_day",
+      "type": "number"
+     },
+     {
+      "name": "pct_rated_homes_one_star",
+      "type": "number"
+     },
+     {
+      "name": "homes_last_standard_inspection_over_2_years_ago",
+      "type": "integer"
+     },
+     {
+      "name": "pct_homes_last_standard_inspection_over_2_years_ago",
+      "type": "number"
+     }
+    ],
+    "missingValues": [
+     ""
+    ]
+   }
+  }
+ ]
+}

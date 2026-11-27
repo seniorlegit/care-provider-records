@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below. The source of truth is https://seniorlegit.com/data/."
+title: "Senior Legit: US care provider records from CMS"
+type: dataset
+authors:
+  - name: "Senior Legit"
+    website: "https://seniorlegit.com/"
+    email: "hello@seniorlegit.com"
+url: "https://seniorlegit.com/data/"
+repository: "https://github.com/seniorlegit/care-provider-records"
+version: "2026-10-01"
+date-released: "2026-11-27"
+license: CC-BY-4.0
+keywords:
+  - nursing homes
+  - home health
+  - hospice
+  - dialysis
+  - long-term care
+  - CMS
+  - Medicare
+  - open data
+abstract: >-
+  One row per Medicare- or Medicaid-certified nursing home (14,686), home health agency (12,409),
+  hospice (6,470), dialysis center (7,471), inpatient rehabilitation facility (1,222) and long-term care
+  hospital (311), plus a state table of nursing home inspection citations at actual harm or immediate
+  jeopardy, compiled from CMS Provider Data Catalog files (nursing homes updated 2026-10-01; home health
+  2026-09-21; hospice 2026-11-05; dialysis 2026-10-22; inpatient rehabilitation and long-term care
+  hospitals 2026-09-11). An empty value means not in the federal record, never zero.
+# identifiers:            # add after the Zenodo deposit (see UPLOAD_STEPS.md, step Z6)
+#   - type: doi
+#     value: "10.5281/zenodo.XXXXXXX"
+#     description: "This version"

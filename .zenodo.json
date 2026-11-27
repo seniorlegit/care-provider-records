@@ -1,0 +1,19 @@
+{
+  "upload_type": "dataset",
+  "title": "Senior Legit: US care provider records from CMS",
+  "version": "2026-10-01",
+  "publication_date": "2026-11-27",
+  "creators": [{"name": "Senior Legit"}],
+  "description": "<p>One row per Medicare- or Medicaid-certified nursing home (14,686), home health agency (12,409), hospice (6,470), dialysis center (7,471), inpatient rehabilitation facility (1,222) and long-term care hospital (311), plus a state table of nursing home inspection citations at actual harm or immediate jeopardy (50 states and DC), compiled from the bulk files of the CMS Provider Data Catalog. CSV and Parquet.</p><p>The source of truth is <a href=\"https://seniorlegit.com/data/\">seniorlegit.com/data/</a>, where every provider has its full record in English and Spanish. Method for the state table: <a href=\"https://seniorlegit.com/nursing-home-harm-citations-by-state/#method\">seniorlegit.com/nursing-home-harm-citations-by-state/</a>.</p><p>An empty value means the value is not in the federal record. It never means zero. The state table counts inspection records and does not rank states by quality of care.</p><p>The CMS source data is a U.S. Government work in the public domain; the compilation is offered under CC BY 4.0. Not affiliated with or endorsed by CMS. Not medical or legal advice.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": ["nursing homes", "home health", "hospice", "dialysis", "long-term care", "CMS", "Medicare", "Care Compare", "open data", "United States"],
+  "language": "eng",
+  "related_identifiers": [
+    {"identifier": "https://seniorlegit.com/data/", "relation": "isDerivedFrom", "resource_type": "dataset"},
+    {"identifier": "https://seniorlegit.com/nursing-home-harm-citations-by-state/", "relation": "isDocumentedBy", "resource_type": "publication-other"},
+    {"identifier": "https://data.cms.gov/provider-data/", "relation": "isDerivedFrom", "resource_type": "dataset"},
+    {"identifier": "https://github.com/seniorlegit/care-provider-records", "relation": "isSupplementedBy", "resource_type": "dataset"}
+  ],
+  "notes": "Version is the CMS nursing home file date. Refreshed when CMS publishes new files. File addresses, dates and SHA-256: manifest.json."
+}

@@ -1,0 +1,252 @@
+{
+ "name": "senior-legit-care-provider-records",
+ "version": "2026-10-01",
+ "source_of_truth": "https://seniorlegit.com/data/",
+ "files": [
+  {
+   "name": "nursing-homes",
+   "rows": 14686,
+   "columns": [
+    "ccn",
+    "name",
+    "city",
+    "state",
+    "zip",
+    "county",
+    "overall_rating",
+    "health_inspection_rating",
+    "staffing_rating",
+    "qm_rating",
+    "certified_beds",
+    "latest_standard_inspection",
+    "health_citations_latest_cycle",
+    "health_citations_published",
+    "harm_or_worse_citations",
+    "immediate_jeopardy_citations",
+    "fines_usd_3y",
+    "fines_and_payment_denials_3y",
+    "total_nurse_hours_per_resident_day",
+    "nursing_staff_turnover_pct",
+    "special_focus_status",
+    "abuse_icon"
+   ],
+   "csv": {
+    "path": "data/nursing-homes.csv",
+    "bytes": 1716609,
+    "sha256": "20a09a3d0d2c60a8a786a856c39c14842b79d2606de75bcc515ddc0f12cd3827"
+   },
+   "parquet": {
+    "path": "data/nursing-homes.parquet",
+    "bytes": 712759,
+    "sha256": "c42a54450b2d740e1a10252dc63775a3c8689f2ef22c3155c7dfe30b2c7df9ca"
+   },
+   "cms_file": {
+    "title": "Provider Information",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/0970c657767e40f8521187d02ba8d0ed_1792181744/NH_ProviderInfo_Oct2026.csv",
+    "modified": "2026-10-01",
+    "released": "2026-10-28"
+   }
+  },
+  {
+   "name": "home-health-agencies",
+   "rows": 12409,
+   "columns": [
+    "ccn",
+    "name",
+    "city",
+    "state",
+    "zip",
+    "quality_of_patient_care_star",
+    "patient_or_family_survey_star",
+    "completed_surveys",
+    "ownership",
+    "discharge_to_community_rate",
+    "preventable_hospitalization_rate"
+   ],
+   "csv": {
+    "path": "data/home-health-agencies.csv",
+    "bytes": 998006,
+    "sha256": "206fc1f625cf66a60ccb2180222e434041446870345cede4d3edc6bd44400bc1"
+   },
+   "parquet": {
+    "path": "data/home-health-agencies.parquet",
+    "bytes": 411269,
+    "sha256": "ef4b80cbdff37f4cd83980e057b31320093347b1c2ebd5f8cb5b569afd88b9ea"
+   },
+   "cms_file": {
+    "title": "Home Health Care Agencies",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/92900270a41131976715718c15738673_1791237945/HH_Provider_Oct2026.csv",
+    "modified": "2026-09-21",
+    "released": "2026-10-21"
+   }
+  },
+  {
+   "name": "hospices",
+   "rows": 6470,
+   "columns": [
+    "ccn",
+    "name",
+    "city",
+    "state",
+    "zip",
+    "county",
+    "patient_or_family_survey_star",
+    "pct_rated_9_or_10",
+    "hospice_care_index",
+    "pct_visited_last_days_of_life",
+    "ownership"
+   ],
+   "csv": {
+    "path": "data/hospices.csv",
+    "bytes": 538867,
+    "sha256": "d22590e7e874841a68c0f89564c83a968c7e0cc3b8ad8b95e60fe9d8cbad099a"
+   },
+   "parquet": {
+    "path": "data/hospices.parquet",
+    "bytes": 215205,
+    "sha256": "3b83d086ce78e2fd6a95a9947f2ad1e5d0105dcc8fe103abdcf4d49931c74f61"
+   },
+   "cms_file": {
+    "title": "Hospice - General Information",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/a41ea139a065bf901e922147ddda6ff2_1793909115/Hospice_General-Information_Nov2026.csv",
+    "modified": "2026-11-05",
+    "released": "2026-11-20"
+   }
+  },
+  {
+   "name": "dialysis-centers",
+   "rows": 7471,
+   "columns": [
+    "ccn",
+    "name",
+    "city",
+    "state",
+    "zip",
+    "county",
+    "quality_of_patient_care_star",
+    "patient_or_family_survey_star",
+    "ownership",
+    "chain_organization",
+    "dialysis_stations",
+    "cms_mortality_comparison"
+   ],
+   "csv": {
+    "path": "data/dialysis-centers.csv",
+    "bytes": 785054,
+    "sha256": "420353cd3a8bfe478b25e5b98af909394fed7f9f69b103359d35b6ce43c69503"
+   },
+   "parquet": {
+    "path": "data/dialysis-centers.parquet",
+    "bytes": 271487,
+    "sha256": "0b8915879d185101fd9eca1bdf8ed7b02271bd86434951e1329212a1fa2132cb"
+   },
+   "cms_file": {
+    "title": "Dialysis Facility - Listing by Facility",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/610e4ab03db86f9cfac93530c3ba5a7c_1792706819/DFC_FACILITY_2.csv",
+    "modified": "2026-10-22",
+    "released": "2026-10-28"
+   }
+  },
+  {
+   "name": "inpatient-rehabilitation-facilities",
+   "rows": 1222,
+   "columns": [
+    "ccn",
+    "name",
+    "city",
+    "state",
+    "zip",
+    "county",
+    "ownership",
+    "discharge_to_community_rate",
+    "cms_discharge_to_community_comparison",
+    "potentially_preventable_readmission_rate"
+   ],
+   "csv": {
+    "path": "data/inpatient-rehabilitation-facilities.csv",
+    "bytes": 149202,
+    "sha256": "b20f4845a7e538fc3276f4ac163fbffe4d6ea99da18fe5874c6308e1fe04228a"
+   },
+   "parquet": {
+    "path": "data/inpatient-rehabilitation-facilities.parquet",
+    "bytes": 65578,
+    "sha256": "e509eb0958a6f672572fd86e64f90e621fbbdd6d4ec4bee540607c23ea0bfcf2"
+   },
+   "cms_file": {
+    "title": "Inpatient Rehabilitation Facility - General Information",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/dfc1c2f6b3882096ee5eff28272b1028_1788977188/Inpatient_Rehabilitation_Facility-General_Information_Sep2026.csv",
+    "modified": "2026-08-12",
+    "released": "2026-09-23"
+   }
+  },
+  {
+   "name": "long-term-care-hospitals",
+   "rows": 311,
+   "columns": [
+    "ccn",
+    "name",
+    "city",
+    "state",
+    "zip",
+    "county",
+    "ownership",
+    "beds",
+    "discharge_to_community_rate",
+    "cms_discharge_to_community_comparison",
+    "potentially_preventable_readmission_rate"
+   ],
+   "csv": {
+    "path": "data/long-term-care-hospitals.csv",
+    "bytes": 40223,
+    "sha256": "64916e0418ea8b4350e32413fad5cf62a2627314d11084d0e8781fafa58b4022"
+   },
+   "parquet": {
+    "path": "data/long-term-care-hospitals.parquet",
+    "bytes": 26006,
+    "sha256": "ac09bb33cff856716a391252abd4526d377b153bd578bec726a2c64040c04d90"
+   },
+   "cms_file": {
+    "title": "Long-Term Care Hospital - General Information",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/2b538c65447e4897d75b0365b394e49b_1788977190/Long-Term_Care_Hospital-General_Information_Sep2026.csv",
+    "modified": "2026-08-12",
+    "released": "2026-09-23"
+   }
+  },
+  {
+   "name": "nursing-home-harm-citations-by-state",
+   "rows": 51,
+   "columns": [
+    "state",
+    "state_name",
+    "nursing_homes",
+    "homes_with_harm_or_worse_citation",
+    "pct_homes_with_harm_or_worse_citation",
+    "homes_with_immediate_jeopardy_citation",
+    "pct_homes_with_immediate_jeopardy_citation",
+    "fines_usd_3y",
+    "fines_usd_per_home",
+    "median_nursing_staff_turnover_pct",
+    "median_total_nurse_hours_per_resident_day",
+    "pct_rated_homes_one_star",
+    "homes_last_standard_inspection_over_2_years_ago",
+    "pct_homes_last_standard_inspection_over_2_years_ago"
+   ],
+   "csv": {
+    "path": "data/nursing-home-harm-citations-by-state.csv",
+    "bytes": 3959,
+    "sha256": "08000598b1962d6f65e8eba7d6f82d116a7612d90d574694e39d832708529d7b"
+   },
+   "parquet": {
+    "path": "data/nursing-home-harm-citations-by-state.parquet",
+    "bytes": 14161,
+    "sha256": "09df09232f0bca20c459b43304396c53c358c2ba0af0a3dda4fd2d73410cb79e"
+   },
+   "cms_file": {
+    "title": "Provider Information",
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/0970c657767e40f8521187d02ba8d0ed_1792181744/NH_ProviderInfo_Oct2026.csv",
+    "modified": "2026-10-01",
+    "released": "2026-10-28"
+   }
+  }
+ ]
+}
