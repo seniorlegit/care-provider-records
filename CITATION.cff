@@ -6,10 +6,12 @@ authors:
   - name: "Senior Legit"
     website: "https://seniorlegit.com/"
     email: "hello@seniorlegit.com"
+doi: "10.5281/zenodo.24617749"
 url: "https://seniorlegit.com/data/"
 repository: "https://github.com/seniorlegit/care-provider-records"
+repository-artifact: "https://zenodo.org/records/24617749"
 version: "2026-10-01"
-date-released: "2026-11-27"
+date-released: "2026-11-29"
 license: CC-BY-4.0
 keywords:
   - nursing homes
@@ -27,7 +29,10 @@ abstract: >-
   jeopardy, compiled from CMS Provider Data Catalog files (nursing homes updated 2026-10-01; home health
   2026-09-21; hospice 2026-11-05; dialysis 2026-10-22; inpatient rehabilitation and long-term care
   hospitals 2026-09-11). An empty value means not in the federal record, never zero.
-# identifiers:            # add after the Zenodo deposit (see UPLOAD_STEPS.md, step Z6)
-#   - type: doi
-#     value: "10.5281/zenodo.XXXXXXX"
-#     description: "This version"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24617749"
+    description: "CERN Zenodo archival version DOI"
+  - type: url
+    value: "https://huggingface.co/datasets/SeniorLegit1/cms-skilled-nursing-eb-survival-2026"
+    description: "Hugging Face open dataset mirror"

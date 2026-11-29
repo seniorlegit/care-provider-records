@@ -505,5 +505,12 @@
     ]
    }
   }
- ]
+ ],
+ "id": "https://doi.org/10.5281/zenodo.24617749",
+ "doi": "10.5281/zenodo.24617749",
+ "mirrors": {
+  "zenodo": "https://zenodo.org/records/24617749",
+  "huggingface": "https://huggingface.co/datasets/SeniorLegit1/cms-skilled-nursing-eb-survival-2026",
+  "github": "https://github.com/seniorlegit/care-provider-records"
+ }
 }

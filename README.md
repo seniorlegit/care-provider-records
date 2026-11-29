@@ -91,11 +91,15 @@ Read every column as text first: `ccn` and `zip` keep leading zeros, and an empt
 
 `datapackage.json` describes every file and column as a [Frictionless Data Package](https://specs.frictionlessdata.io/data-package/) (`pip install frictionless && frictionless validate datapackage.json`).
 
-## Also published at
+## Also published at (verified 2026-11-29)
 
-- Hugging Face: https://huggingface.co/datasets/seniorlegit/care-provider-records (after upload)
-- Kaggle: (added after upload)
-- Zenodo DOI: (added after the deposit; also in `CITATION.cff`)
+- **Canonical Web Directory (42,569 Medicare-certified providers, bilingual EN/ES):** https://seniorlegit.com/data/
+- **CERN Zenodo Archival DOI:** [10.5281/zenodo.24617749](https://doi.org/10.5281/zenodo.24617749) ([Record](https://zenodo.org/records/24617749) · [Community](https://zenodo.org/communities/seniorlegit))
+- **Hugging Face Dataset:** https://huggingface.co/datasets/SeniorLegit1/cms-skilled-nursing-eb-survival-2026
+- **GitHub Data Mirror:** https://github.com/seniorlegit/care-provider-records
+- **Machine-Readable Discovery:** [ai-data.json](https://seniorlegit.com/.well-known/ai-data.json) · [RFC 10008 search](https://seniorlegit.com/.well-known/search) · [llms.txt](https://seniorlegit.com/llms.txt)
+
+Nationally in the 2026-10-01 CMS nursing home files (14,686 facilities, 1,567,009 licensed beds): 8,153 homes (55.5%) carry G-to-L actual harm citations, 4,334 (29.5%) carry immediate jeopardy citations, and 6,468 (44.0%) accumulated $445,738,479 ($445.7M) in 3-year federal fines. An additional 436 compliance-verified state, county, and assisted-living open-data shards (1,558,899 records) are staged for edge open-data distribution (`sl-open-data`).
 
 ## Corrections
 
@@ -107,9 +111,9 @@ The CMS source data is a work of the U.S. Government and in the public domain. T
 
 ## Cite
 
-> Senior Legit. *Senior Legit: US care provider records from CMS*, version 2026-10-01. https://seniorlegit.com/data/
+> Senior Legit. *Senior Legit: US care provider records from CMS*, version 2026-10-01. DOI: 10.5281/zenodo.24617749. https://seniorlegit.com/data/
 
-`CITATION.cff` has the machine-readable form (the DOI is added there once the Zenodo record exists).
+`CITATION.cff` has the machine-readable form including Zenodo DOI `10.5281/zenodo.24617749` and the Hugging Face dataset mirror.
 
 ## Refresh
 
